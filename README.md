@@ -1,16 +1,16 @@
 # Hi, I'm Sahla Subair! 👋
 
-🎓 Computer Science and Engineering Student at P.A. College of Engineering.
+🎓 Recent Computer Science and Engineering Graduate from P.A. College of Engineering.
 
-💻 Aspiring Software Developer passionate about building practical applications and exploring new technologies.
+💻 Aspiring Software Developer passionate about building practical applications and exploring emerging technologies.
 
 ## 🚀 About Me
 
-- 🎓 Pursuing B.E. in Computer Science and Engineering.
+- 🎓 Recent B.E. Computer Science and Engineering graduate.
 - 💡 Interested in Software Development, Web Development, and Artificial Intelligence.
-- 🌱 Currently learning Python and AI technologies.
+- 🌱 Continuously learning Python and AI technologies.
 - 🔨 Building projects that solve real-world problems.
-- 📌 Always eager to learn and improve my technical skills.
+- 📌 Eager to learn, grow, and contribute to innovative projects.
 
 ## 🛠️ Technical Skills
 
@@ -23,6 +23,7 @@
 ## 📂 Featured Projects
 
 ### FashionHub – Online Fashion Shopping Website
+
 - Developed an e-commerce website using PHP and MySQL.
 - Implemented product management, shopping cart, wishlist, checkout, and order tracking.
 - Created an admin dashboard with sales reports and order management.
